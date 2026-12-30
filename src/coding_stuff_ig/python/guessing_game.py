@@ -20,6 +20,8 @@ def guessing_game():
                 try_again = input("Ya wanna try again? (yes/no): ").lower()
                 if try_again == "yes":
                     print("Sweet! Good luck:3\n")
+                    number_to_guess = randint(1, 50)
+                    tries = 0
                     continue
                 else:
                     print("Alright:3 Bye!")
